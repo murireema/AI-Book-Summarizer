@@ -1,0 +1,5 @@
+openai==1.109.1
+python-dotenv==1.1.1
+beautifulsoup4==4.14.0
+lxml==6.0.2
+tiktoken==0.7.0
